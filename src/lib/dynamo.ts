@@ -56,3 +56,18 @@ export type CharterRecord = {
   whyJoin: string;
   submittedAt: string;
 };
+
+export const KIDS_INQUIRY_TABLE = "kaosmt-kids-inquiries";
+
+export type KidsInquiryRecord = {
+  id: string;
+  parentName: string;
+  email: string;
+  phone: string;
+  childFirstName: string;
+  childAge: string;
+  interests: string[];
+  questions: string;
+  parentConfirmed: boolean;
+  submittedAt: string;
+};

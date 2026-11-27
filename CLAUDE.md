@@ -42,3 +42,5 @@ Marketing landing page for **Kaos Muay Thai** — Muay Thai & Krav Maga academy 
 ## Mistakes to Avoid
 
 _Add lessons learned here as the project progresses._
+
+- The `/kids-muay-thai` page intentionally deviates from the global CTA standard ("Claim Your Spot" → `#contact-form`): its CTAs read "Get Program Details" / "Send My Interest" and scroll to `#kids-interest-form`, posting to a separate `/api/kids-inquiry` route. This is correct, not a bug to "fix" — the Teen program has no launch date yet, so "Claim Your Spot" would overpromise an open enrollment slot that doesn't exist.
